@@ -1,0 +1,9 @@
+{
+  "id": "674ba780-e5f3-4d96-9649-8309c4563a16",
+  "alias": "PoliciesPnpExtNew2Library",
+  "componentType": "Library",
+
+  // The "*" signifies that the version should be taken from the package.json
+  "version": "*",
+  "manifestVersion": 2
+}
